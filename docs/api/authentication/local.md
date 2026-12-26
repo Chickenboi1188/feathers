@@ -140,7 +140,7 @@ export default (app: Application) => {
 As of Feathers v5, external [resolvers](../schema/resolvers.md) using the `schemaHooks.resolveExternal` hook are the preferred method to hide or change fields for external requests. The following will always hide the user password for external responses and events:
 
 ```ts
-import { resolve, schemaHooks } from '@feathersjs/schema'
+import { hooks as schemaHooks, resolve } from '@feathersjs/schema'
 
 export const userExternalResolver = resolve<User, HookContext>({
   properties: {
